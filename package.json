@@ -1,0 +1,25 @@
+{
+  "name": "casing-design-suite",
+  "version": "1.0.0",
+  "description": "Casing Design Suite - Theoretical & Graphical methods",
+  "main": "main.js",
+  "author": "Casing Design",
+  "license": "UNLICENSED",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder"
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.casing.designsuite",
+    "productName": "Casing Design Suite",
+    "files": ["main.js", "app/**/*"],
+    "win": { "target": ["nsis", "portable"] },
+    "mac": { "target": ["dmg"], "category": "public.app-category.productivity" },
+    "linux": { "target": ["AppImage"], "category": "Utility" },
+    "artifactName": "${productName}-${version}-${os}.${ext}"
+  }
+}
